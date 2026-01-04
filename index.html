@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePass Validator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Security Dashboard</h2>
+        <p>Test your password strength or generate a new secure key.</p>
+
+        <div class="input-group">
+            <input type="text" id="passwordInput" placeholder="Enter password to check...">
+            <div id="toggleVisibility" onclick="togglePassword()">👁️</div>
+        </div>
+
+        <div class="strength-meter">
+            <div id="strength-bar"></div>
+        </div>
+        <p id="message">Password is empty</p>
+
+        <button onclick="generatePassword()">Generate Secure Password</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
